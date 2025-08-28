@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <title>NFL Card Breaker Overlay</title>
+    <style>
+        body {
+            background-color: #1e1e1e;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .team {
+            border: 1px solid #444;
+            margin: 10px;
+            padding: 10px;
+            width: 22%;
+            background-color: #2e2e2e;
+            border-radius: 8px;
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        .team:nth-child(n) {
+            animation-delay: calc(0.1s * var(--i));
+        }
+        .team img {
+            width: 50px;
+            height: 50px;
+            transition: transform 0.3s ease;
+        }
+        .team img:hover {
+            transform: scale(1.2);
+        }
+        .team-name {
+            font-weight: bold;
+            margin-top: 5px;
+        }
+        .buyer-input {
+            margin-top: 5px;
+            width: 90%;
+            padding: 5px;
+            border-radius: 4px;
+            border: none;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class='team' style='--i:0'>
+        <img src='logos/arizona_cardinals.png' alt='Logo'>
+        <div class='team-name'>Arizona Cardinals</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_0'>
+    </div>
+    
+    <div class='team' style='--i:1'>
+        <img src='logos/atlanta_falcons.png' alt='Logo'>
+        <div class='team-name'>Atlanta Falcons</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_1'>
+    </div>
+    
+    <div class='team' style='--i:2'>
+        <img src='logos/baltimore_ravens.png' alt='Logo'>
+        <div class='team-name'>Baltimore Ravens</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_2'>
+    </div>
+    
+    <div class='team' style='--i:3'>
+        <img src='logos/buffalo_bills.png' alt='Logo'>
+        <div class='team-name'>Buffalo Bills</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_3'>
+    </div>
+    
+    <div class='team' style='--i:4'>
+        <img src='logos/carolina_panthers.png' alt='Logo'>
+        <div class='team-name'>Carolina Panthers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_4'>
+    </div>
+    
+    <div class='team' style='--i:5'>
+        <img src='logos/chicago_bears.png' alt='Logo'>
+        <div class='team-name'>Chicago Bears</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_5'>
+    </div>
+    
+    <div class='team' style='--i:6'>
+        <img src='logos/cincinnati_bengals.png' alt='Logo'>
+        <div class='team-name'>Cincinnati Bengals</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_6'>
+    </div>
+    
+    <div class='team' style='--i:7'>
+        <img src='logos/cleveland_browns.png' alt='Logo'>
+        <div class='team-name'>Cleveland Browns</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_7'>
+    </div>
+    
+    <div class='team' style='--i:8'>
+        <img src='logos/dallas_cowboys.png' alt='Logo'>
+        <div class='team-name'>Dallas Cowboys</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_8'>
+    </div>
+    
+    <div class='team' style='--i:9'>
+        <img src='logos/denver_broncos.png' alt='Logo'>
+        <div class='team-name'>Denver Broncos</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_9'>
+    </div>
+    
+    <div class='team' style='--i:10'>
+        <img src='logos/detroit_lions.png' alt='Logo'>
+        <div class='team-name'>Detroit Lions</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_10'>
+    </div>
+    
+    <div class='team' style='--i:11'>
+        <img src='logos/green_bay_packers.png' alt='Logo'>
+        <div class='team-name'>Green Bay Packers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_11'>
+    </div>
+    
+    <div class='team' style='--i:12'>
+        <img src='logos/houston_texans.png' alt='Logo'>
+        <div class='team-name'>Houston Texans</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_12'>
+    </div>
+    
+    <div class='team' style='--i:13'>
+        <img src='logos/indianapolis_colts.png' alt='Logo'>
+        <div class='team-name'>Indianapolis Colts</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_13'>
+    </div>
+    
+    <div class='team' style='--i:14'>
+        <img src='logos/jacksonville_jaguars.png' alt='Logo'>
+        <div class='team-name'>Jacksonville Jaguars</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_14'>
+    </div>
+    
+    <div class='team' style='--i:15'>
+        <img src='logos/kansas_city_chiefs.png' alt='Logo'>
+        <div class='team-name'>Kansas City Chiefs</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_15'>
+    </div>
+    
+    <div class='team' style='--i:16'>
+        <img src='logos/las_vegas_raiders.png' alt='Logo'>
+        <div class='team-name'>Las Vegas Raiders</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_16'>
+    </div>
+    
+    <div class='team' style='--i:17'>
+        <img src='logos/los_angeles_chargers.png' alt='Logo'>
+        <div class='team-name'>Los Angeles Chargers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_17'>
+    </div>
+    
+    <div class='team' style='--i:18'>
+        <img src='logos/los_angeles_rams.png' alt='Logo'>
+        <div class='team-name'>Los Angeles Rams</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_18'>
+    </div>
+    
+    <div class='team' style='--i:19'>
+        <img src='logos/miami_dolphins.png' alt='Logo'>
+        <div class='team-name'>Miami Dolphins</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_19'>
+    </div>
+    
+    <div class='team' style='--i:20'>
+        <img src='logos/minnesota_vikings.png' alt='Logo'>
+        <div class='team-name'>Minnesota Vikings</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_20'>
+    </div>
+    
+    <div class='team' style='--i:21'>
+        <img src='logos/new_england_patriots.png' alt='Logo'>
+        <div class='team-name'>New England Patriots</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_21'>
+    </div>
+    
+    <div class='team' style='--i:22'>
+        <img src='logos/new_orleans_saints.png' alt='Logo'>
+        <div class='team-name'>New Orleans Saints</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_22'>
+    </div>
+    
+    <div class='team' style='--i:23'>
+        <img src='logos/new_york_giants.png' alt='Logo'>
+        <div class='team-name'>New York Giants</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_23'>
+    </div>
+    
+    <div class='team' style='--i:24'>
+        <img src='logos/new_york_jets.png' alt='Logo'>
+        <div class='team-name'>New York Jets</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_24'>
+    </div>
+    
+    <div class='team' style='--i:25'>
+        <img src='logos/philadelphia_eagles.png' alt='Logo'>
+        <div class='team-name'>Philadelphia Eagles</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_25'>
+    </div>
+    
+    <div class='team' style='--i:26'>
+        <img src='logos/pittsburgh_steelers.png' alt='Logo'>
+        <div class='team-name'>Pittsburgh Steelers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_26'>
+    </div>
+    
+    <div class='team' style='--i:27'>
+        <img src='logos/san_francisco_49ers.png' alt='Logo'>
+        <div class='team-name'>San Francisco 49ers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_27'>
+    </div>
+    
+    <div class='team' style='--i:28'>
+        <img src='logos/seattle_seahawks.png' alt='Logo'>
+        <div class='team-name'>Seattle Seahawks</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_28'>
+    </div>
+    
+    <div class='team' style='--i:29'>
+        <img src='logos/tampa_bay_buccaneers.png' alt='Logo'>
+        <div class='team-name'>Tampa Bay Buccaneers</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_29'>
+    </div>
+    
+    <div class='team' style='--i:30'>
+        <img src='logos/tennessee_titans.png' alt='Logo'>
+        <div class='team-name'>Tennessee Titans</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_30'>
+    </div>
+    
+    <div class='team' style='--i:31'>
+        <img src='logos/washington_commanders.png' alt='Logo'>
+        <div class='team-name'>Washington Commanders</div>
+        <input type='text' class='buyer-input' placeholder='Buyer Name' id='buyer_31'>
+    </div>
+    
+</body>
+</html>
